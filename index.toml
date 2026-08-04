@@ -1292,7 +1292,7 @@ metafile = true
 
 [[files]]
 file = "servers.dat"
-hash = "05feb22535ecc07872f9fbdfe0daf019d09ffa476b9c3afe9236e50651b14566"
+hash = "317695086550dbd61818ec1821e01d79cffb30667f7f41872030b5d0c6258803"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
