@@ -1,0 +1,8 @@
+name = "Create: The Air War"
+filename = "create_the_air_wars-4.67.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GMrNnOis/versions/JnF14u1u/create_the_air_wars-4.67.jar"
+hash-format = "sha512"
+hash = "74c617d342c7c43b9ef67e22d3791a0ca7681bb64792c29ae45bfaafb2f9fe3c74d711b2c7334b008c446c1dae3eec4c208a28e55a37d27a0df2627a1e05ee5b"

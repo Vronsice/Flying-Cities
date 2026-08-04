@@ -1,0 +1,8 @@
+name = "Millenaire"
+filename = "millenaire-9.0.0-beta.2.jar"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=1zlmXnkU4OgDHdoGcrJfGaeJzPISAj00D&export=download&confirm=t"
+hash-format = "sha512"
+hash = "d385fd361179950addc20af996cfdd37a8200cf5dcebf06c2888c05c5026d53c85a79ad8f60f8c5709a2ae2ca0cf286b7161311579df9b2eba56baeb9815181b"

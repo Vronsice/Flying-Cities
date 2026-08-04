@@ -1,0 +1,8 @@
+name = "When Dungeons Arise"
+filename = "DungeonsArise-1.21.1-2.1.68-release.jar"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=1wHhn5JccqrPsFMJDXa1BVqF3mO3ZbUpI&export=download&confirm=t"
+hash-format = "sha512"
+hash = "194bc57bfbcfc05c294937fd8e24c5d3d592f5e85c7e9ad7b321e17c646ae27bf40d1d146153dd6222e2974610decba3aed9b578c6efd3bdfa3916a922c1c6d0"

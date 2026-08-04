@@ -1,0 +1,81 @@
+{
+	icon: {
+		id: "minecraft:raw_iron"
+	}
+	id: "069EC37D984D1316"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{
+			count: 8
+			id: "444B3B11EB4F0B38"
+			item: {
+				count: 1
+				id: "minecraft:raw_iron"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 8
+			id: "127AB570F6262881"
+			item: {
+				count: 1
+				id: "minecraft:raw_copper"
+			}
+			weight: 18.0f
+		}
+		{
+			count: 16
+			id: "32EE22EB7D0CFFEA"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "41A548D5BFEB7830"
+			item: {
+				count: 1
+				id: "minecraft:raw_gold"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "045E65C60B734F3F"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "02F4733C55614651"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			weight: 8.0f
+		}
+		{
+			id: "13C10430F771E14A"
+			item: {
+				count: 1
+				id: "minecraft:iron_block"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "36CAD77CD2CC6CE9"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 2.0f
+		}
+	]
+	use_title: true
+}

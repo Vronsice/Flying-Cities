@@ -1,0 +1,71 @@
+{
+	icon: {
+		id: "minecraft:iron_sword"
+	}
+	id: "590D0240E8CD63C5"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 32
+			id: "7E54D91E52363EEA"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 8
+			id: "2B28B2D4254F9585"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "5F349EE21E5BC92A"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "32BC56BB3195BBF9"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "201CCDD49253AFBC"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "6DC379DF03819209"
+			item: {
+				count: 1
+				id: "simplyswords:iron_spear"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "4C0EEE5EE7254A79"
+			item: {
+				count: 1
+				id: "simplyswords:iron_katana"
+			}
+			weight: 5.0f
+		}
+	]
+	use_title: true
+}

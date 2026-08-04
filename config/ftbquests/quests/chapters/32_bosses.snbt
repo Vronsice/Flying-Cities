@@ -1,0 +1,348 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "32_bosses"
+	group: ""
+	icon: {
+		id: "cataclysm:monstrous_horn"
+	}
+	id: "7583F105315ADDF2"
+	order_index: 13
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "71C7CE42CE163AA8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1E7862B48EFE389F"
+					type: "random"
+				}
+				{
+					id: "1A1BB493725E6D72"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "472392EAD36C81FF"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0EA2C2D8DF9C9400"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5FE9006BA430BACE"
+					type: "random"
+				}
+				{
+					id: "282D6C004F36226B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				id: "5F0503D8D9571AA9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "122AADC671474688"
+			rewards: [
+				{
+					count: 2
+					id: "05EBD8E4FE960B18"
+					item: {
+						count: 1
+						id: "cataclysm:ancient_metal_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "4B52ACD2666DA142"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "6E2A63F760C79ABC"
+				item: { count: 1, id: "cataclysm:ancient_metal_ingot" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "1D69FD71422BC2AC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1DA02B29748CF722"
+					type: "random"
+				}
+				{
+					id: "759BFAD8C4736F35"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "1D2CD0728E9B6A35"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "0CEEB5FC4C9C8476"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "381CF4B5CEFBA0BB"
+					type: "random"
+				}
+				{
+					id: "61B30CC5364C043C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:ignis"
+				id: "0D45A25C617B6640"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5C31F4B3BE7663BB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3DDBC4E1873B0A81"
+					type: "random"
+				}
+				{
+					id: "0F974CE6C0F66256"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				id: "1A9BA24BC9852FD6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "688ADDE563B5999D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "100A4F84F3C75CBC"
+					type: "random"
+				}
+				{
+					id: "102C171E29107B9A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				id: "19185FE640CF361B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "19B200552BCC1E08"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3E1D1D21CF55B76E"
+					type: "random"
+				}
+				{
+					id: "077832906D1758F1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				id: "686186D83D6782F5"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "16FDA8C801563537"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "37706B22D94A846C"
+					type: "random"
+				}
+				{
+					id: "469FE6787704F1DA"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				id: "387DFE757D87DD1A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "527ADA84503CD2D2"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "128C5E34FD0448C5"
+					type: "random"
+				}
+				{
+					id: "7478FAAF8D9875B9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "74BC3A332DF90E96"
+				item: { count: 1, id: "cataclysm:gauntlet_of_bulwark" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "5CE70653D0B7B4C1"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6FF0D1236A489CE0"
+					type: "random"
+				}
+				{
+					id: "36D8A2B553624072"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "39E21A2B36287B49"
+				item: { count: 1, id: "cataclysm:monstrous_helm" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "7E41FEEFDBCC1678"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1C51ED70508297F1"
+					type: "random"
+				}
+				{
+					id: "32BF2258750A1BD6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "3EB7A4645015F89A"
+				item: { count: 1, id: "cataclysm:void_core" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "6F198358AB76C471"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1EF5654C8AB239F5"
+					type: "random"
+				}
+				{
+					id: "20EA96F31599EAB2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "7CC3996796204DF6"
+				item: { count: 1, id: "cataclysm:infernal_forge" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			id: "62FC37B6B2F97831"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "72E017D7401F2AA6"
+					type: "random"
+				}
+				{
+					description: "Вы одолели всех шестерых"
+					id: "33A95BD5564C4DAA"
+					type: "toast"
+				}
+				{
+					id: "7805C7AAE6EBD1B8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "0683236ADD3AD8AD"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+}

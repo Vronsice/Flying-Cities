@@ -1,0 +1,14 @@
+{
+	icon: {
+		id: "minecraft:iron_pickaxe"
+	}
+	id: "550C3C18DCCDBA0D"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{ id: "1783ABA165F0B67F", item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" } }
+		{ id: "79B3799804C8EF00", item: { count: 1, id: "create:wrench" } }
+		{ id: "4591FC1E2AD91DA3", item: { count: 1, id: "minecraft:diamond_pickaxe" } }
+		{ id: "2F1273CF0508A03F", item: { count: 1, id: "waystones:warp_stone" } }
+	]
+}

@@ -1,0 +1,73 @@
+{
+	icon: {
+		id: "aeronautics:levitite"
+	}
+	id: "7659AD120EF7DE20"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{
+			count: 4
+			id: "3190B2DD08872FE3"
+			item: {
+				count: 1
+				id: "aeronautics:levitite"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 8
+			id: "35C08E4FF27FA42E"
+			item: {
+				count: 1
+				id: "aeronautics:blue_envelope"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "638D91898A5EEDEE"
+			item: {
+				count: 1
+				id: "minecraft:phantom_membrane"
+			}
+			weight: 12.0f
+		}
+		{
+			id: "4668D29070E5C2A3"
+			item: {
+				count: 1
+				id: "aeronautics:wooden_propeller"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "74BF225DEB09EC0D"
+			item: {
+				count: 1
+				id: "simulated:honey_glue"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "0F095D805B65FCBF"
+			item: {
+				count: 1
+				id: "create:super_glue"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "515F60570EA7C835"
+			item: {
+				count: 1
+				id: "aeronautics:pearlescent_levitite"
+			}
+			weight: 4.0f
+		}
+	]
+	use_title: true
+}

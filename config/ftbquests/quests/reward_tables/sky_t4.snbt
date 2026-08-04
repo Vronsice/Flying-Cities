@@ -1,0 +1,69 @@
+{
+	icon: {
+		id: "aeronautics:pearlescent_levitite"
+	}
+	id: "03D405D2647945C7"
+	loot_size: 1
+	order_index: 15
+	rewards: [
+		{
+			count: 4
+			id: "0911CF04D7903A36"
+			item: {
+				count: 1
+				id: "aeronautics:pearlescent_levitite"
+			}
+			weight: 18.0f
+		}
+		{
+			id: "0CF4015B1CD97249"
+			item: {
+				count: 1
+				id: "aeronautics:andesite_propeller"
+			}
+			weight: 14.0f
+		}
+		{
+			id: "0FC5393953E3A2AE"
+			item: {
+				count: 1
+				id: "simulated:gyroscopic_mechanism"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "089E3B94063705AF"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "5188A30CB0182C03"
+			item: {
+				count: 1
+				id: "aeronautics:smart_propeller"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "429B40D473940013"
+			item: {
+				count: 1
+				id: "create:copper_backtank"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "07168C590CCBE6A0"
+			item: {
+				count: 1
+				id: "aeronautics:aviators_goggles"
+			}
+			weight: 3.0f
+		}
+	]
+	use_title: true
+}

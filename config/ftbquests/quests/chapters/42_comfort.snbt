@@ -1,0 +1,361 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "42_comfort"
+	group: ""
+	icon: {
+		id: "waystones:waystone"
+	}
+	id: "4568B15287585E22"
+	order_index: 14
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "60638F4CC21551FC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1E5992E790875423"
+					type: "random"
+				}
+				{
+					id: "4B02001A5D5EE9A7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "07454C3B0DCDB637"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0EA58D59A977579B"
+			rewards: [
+				{
+					count: 2
+					id: "52C368E481E1B1C7"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:stack_upgrade_tier_1"
+					}
+					type: "item"
+				}
+				{
+					id: "50A58019B8EAFBC7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "55998372D860554D"
+				item: { count: 1, id: "sophisticatedstorage:iron_chest" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "55B14DBAB5A99860"
+			rewards: [
+				{
+					id: "31842DA8586C2DEE"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:magnet_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "4F7456CB79DBD1C0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "06754F9D9D6D1060"
+				item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "05AF1317900D7C87"
+			optional: true
+			rewards: [{
+				id: "0313D873EE38F69E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5CB19B34100799B0"
+				item: { count: 1, id: "minecraft:shulker_box" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "3704DA7CA998D66D"
+			rewards: [
+				{
+					id: "5FA5CC6BB377A87E"
+					item: {
+						count: 1
+						id: "waystones:warp_stone"
+					}
+					type: "item"
+				}
+				{
+					id: "5A15BE286D29E216"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "5DCC1F33678C8BCF"
+				item: { count: 1, id: "waystones:waystone" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "6EA5A3D44AA3C948"
+			rewards: [{
+				id: "214D730D21D0CC5F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "34A6BD33FD453783"
+				item: { count: 1, id: "waystones:warp_stone" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "40C1715EA8861F35"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "609B898BE438AC46"
+					type: "random"
+				}
+				{
+					id: "48BEF16B1B5CAC3F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "562A2E1BBAE241A2"
+				item: { components: { "ftbquests:missing_item": "waystones:sharestone" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "4B89FEF08BD0C354"
+			optional: true
+			rewards: [{
+				id: "4ADD6D789FA763E7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7CFF07C200C9551E"
+				item: { count: 1, id: "waystones:portal_scroll" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "3BD0DB7DB0DE4EE4"
+			rewards: [{
+				id: "379C6D27951871CD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "76BF8F146636F337"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "6FC122BEF7BD994E"
+			rewards: [
+				{
+					id: "508A958BDB21C830"
+					item: {
+						count: 1
+						id: "framedblocks:framed_hammer"
+					}
+					type: "item"
+				}
+				{
+					id: "6E14AA6B0EB8CD53"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "6C148BCC82736204"
+				item: { count: 1, id: "framedblocks:framed_cube" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "144C025799D6496B"
+			optional: true
+			rewards: [{
+				id: "03BAF42219786552"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "05473C0FB272E6A2"
+				item: { }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "09A8DAD37D62DA2C"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "253B7746D2A6A524"
+					item: {
+						count: 1
+						id: "mcwbridges:oak_log_bridge_middle"
+					}
+					type: "item"
+				}
+				{
+					id: "566094ED7E8C59AF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "47A7AA8B060C8735"
+				item: { count: 1, id: "mcwfurnitures:oak_table" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "71A4228F5AA654A3"
+			optional: true
+			rewards: [
+				{
+					id: "394E8C700CAC431C"
+					item: {
+						count: 1
+						id: "supplementaries:globe"
+					}
+					type: "item"
+				}
+				{
+					id: "42B798386043BC72"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "70883CED6A323C02"
+				item: { count: 1, id: "supplementaries:way_sign_oak" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "1A7EA26C96B5E0DA"
+			optional: true
+			rewards: [{
+				id: "1938327100782040"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "15C7DFF15792B726"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			id: "378F1F21E9063965"
+			optional: true
+			rewards: [{
+				id: "2104D26DC2BF3A2A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "6366D63205F5B2ED"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "6DC1F1F1F031056C"
+			optional: true
+			rewards: [{
+				id: "61BD6047F60BCACC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "21E0F8663BB4E6F6"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "03A79141EDB6BA69"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "55D660860F579533"
+					type: "choice"
+				}
+				{
+					id: "3F0DBA3D55561AB9"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "54E3A3013AF2284D"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+	]
+}

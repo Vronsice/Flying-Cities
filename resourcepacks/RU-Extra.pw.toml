@@ -1,0 +1,8 @@
+name = "RU-Extra.zip"
+filename = "RU-Extra.zip"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=1-1HE2W4TdloQ8sE1DcyuFBlmodNnjtzp&export=download&confirm=t"
+hash-format = "sha512"
+hash = "f9755247fad5d930a32745f58389c569fc176dbdbe3b5d56b8c446f8023f8a594dadffdd813c9bbd2239d5a2c867d35f59d2fe2ddf0d91da4eb3cce2a6e4cffb"

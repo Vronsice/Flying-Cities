@@ -1,0 +1,292 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "05_capital"
+	group: ""
+	icon: {
+		id: "minecraft:beacon"
+	}
+	id: "44197A8EA8F11642"
+	order_index: 18
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7E8878CEC771B0C9"
+			rewards: [{
+				id: "7EC849F41AE95FB7"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "43362862327863B8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "198D82BA4EB8670B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3538AA4BC1FE6F6E"
+					type: "random"
+				}
+				{
+					id: "2A5873221DA90692"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 32L
+				id: "47412AE856677CD8"
+				item: { count: 1, id: "aeronautics:pearlescent_levitite" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "39D48BF5914FBA28"
+			rewards: [
+				{
+					count: 2
+					id: "6AFF591149888BE2"
+					item: {
+						count: 1
+						id: "simulated:rope_winch"
+					}
+					type: "item"
+				}
+				{
+					id: "194932FB454489D5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "2ABA5276B71062A1"
+				item: { count: 1, id: "simulated:docking_connector" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "466BF762BCA6AD73"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "59D25A26344B2B42"
+					type: "random"
+				}
+				{
+					id: "41858CB479E27687"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "02181152555AAB11"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "738582D8F85B7C85"
+			rewards: [
+				{
+					count: 8
+					id: "209A0F503491712B"
+					item: {
+						count: 1
+						id: "create:blaze_cake"
+					}
+					type: "item"
+				}
+				{
+					id: "1BFBD9D5627B9140"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "1DD961F1FCB634E6"
+				item: { count: 1, id: "create:steam_engine" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "49657714A39379FD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "46E1D3A7266C3E25"
+					type: "random"
+				}
+				{
+					id: "63BAC4CA1FF1B384"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "368AF80A680624CB"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "45E3A65C5EDC3881"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "44B2F7940879868E"
+					type: "random"
+				}
+				{
+					id: "6D13AC29C26ADA6C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "018BEF6046E0D41C"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "3504FDAB70AD5AA0"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0084F520CBE6CC70"
+					type: "random"
+				}
+				{
+					id: "6D1116F6E02A2047"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "032BE3558F4E6E31"
+				item: { count: 1, id: "aeronautics:mounted_potato_cannon" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "0F7D1FF1CA1A4542"
+			rewards: [
+				{
+					id: "6C77352D042888C9"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "41DBD2B7E851B804"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "5379E22186F4F929"
+				item: { count: 1, id: "minecraft:beacon" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "5F69643D077ED86E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "29117DBC14C81099"
+					type: "random"
+				}
+				{
+					description: "Вы прошли основной путь!"
+					id: "30747AF51BDEB735"
+					type: "toast"
+				}
+				{
+					id: "100612F4D56F56F8"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			size: 3.0d
+			tasks: [{
+				id: "23DD65CD332025CE"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "43B6845A5294CB82"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6C74523DC57BAB53"
+					type: "random"
+				}
+				{
+					id: "43855C86CB7FC02C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "3999923D3840F0F0"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			id: "49E1AA72409C855B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "495AD8E8CB744DB1"
+					type: "random"
+				}
+				{
+					id: "433AC80BB7981533"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "5DA0B71D941B33AC"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+	]
+}

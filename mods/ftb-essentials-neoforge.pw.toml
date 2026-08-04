@@ -1,0 +1,8 @@
+name = "FTB Essentials"
+filename = "ftb-essentials-neoforge-2101.1.10.jar"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=10jqsqSDTNW7sZoOy-naQH3quU0gK7c0L&export=download&confirm=t"
+hash-format = "sha512"
+hash = "880e14a280f2078bd7f461853fa9aaf9cd52aaaacaf77ef2bf6942e5654581ce4aab1c037d6360e18333b44e708a7e42410510ceb8f9800414ebf0ff5ab7c64b"

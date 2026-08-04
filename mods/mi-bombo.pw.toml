@@ -1,0 +1,8 @@
+name = "Mi Bombo"
+filename = "mibombo-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2zPWlJG1/versions/MxvkIdyZ/mibombo-1.0.0.jar"
+hash-format = "sha512"
+hash = "3b0edd1f1d4f205bce9e95922f0534f05cee1cfc9d75a8c0634fd94f850589d367988b2678abcb5071ce18b412ee11080942b028ef92bb6933438f73dcee3a5a"

@@ -1,0 +1,73 @@
+{
+	icon: {
+		id: "ars_nouveau:arcane_core"
+	}
+	id: "12AF7E9E61E5AD09"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{
+			count: 24
+			id: "70F3F4C0D9F937C1"
+			item: {
+				count: 1
+				id: "ars_nouveau:source_gem"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "37B49CE28B171141"
+			item: {
+				count: 1
+				id: "ars_nouveau:arcane_core"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 2
+			id: "1CC3624DBFB740D3"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_ingot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "613FDA85111A4E4E"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:deorum_ingot"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 24
+			id: "245964B8F0F43D00"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "5DE5ACA878F417F8"
+			item: {
+				count: 1
+				id: "ars_nouveau:blank_thread"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "485A3DCE1777089C"
+			item: {
+				count: 1
+				id: "occultism:iesnium_ingot"
+			}
+			weight: 5.0f
+		}
+	]
+	use_title: true
+}

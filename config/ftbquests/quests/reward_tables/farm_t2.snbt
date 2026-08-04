@@ -1,0 +1,73 @@
+{
+	icon: {
+		id: "mysticalagriculture:prudentium_essence"
+	}
+	id: "2ACB04C36ECA4C65"
+	loot_size: 1
+	order_index: 8
+	rewards: [
+		{
+			count: 32
+			id: "71995DBE4E68E099"
+			item: {
+				count: 1
+				id: "mysticalagriculture:inferium_essence"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "31DA2B22B72BD0E3"
+			item: {
+				count: 1
+				id: "mysticalagriculture:prudentium_essence"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "3B978CB225CBA8D6"
+			item: {
+				count: 1
+				id: "mysticalagriculture:prosperity_shard"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 32
+			id: "4A614BC941A94EAF"
+			item: {
+				count: 1
+				id: "minecraft:bone_meal"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "4E9E153EBEDA32CE"
+			item: {
+				count: 1
+				id: "productivebees:bee_cage"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "4E5BC929083DADD0"
+			item: {
+				count: 1
+				id: "farmersdelight:rich_soil"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "2D8588EE876F378A"
+			item: {
+				count: 1
+				id: "mysticalagriculture:fertilized_essence"
+			}
+			weight: 6.0f
+		}
+	]
+	use_title: true
+}

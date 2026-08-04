@@ -1,0 +1,371 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "31_weapons"
+	group: ""
+	icon: {
+		id: "simplyswords:iron_katana"
+	}
+	id: "3977E37750889EDC"
+	order_index: 8
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7E1FE5088B4626F1"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "19D8DFF2751B59A4"
+					type: "random"
+				}
+				{
+					id: "61C3F704D2568F9A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "13E015208CF01A99"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "55ECC4162426AC82"
+			rewards: [
+				{
+					count: 8
+					id: "230A06F2CD0B1F2D"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "774BA80C3263A926"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "2B484583AE6196E4"
+				item: { count: 1, id: "simplyswords:iron_katana" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "1B7AA111339FEA24"
+			rewards: [
+				{
+					count: 8
+					id: "5AD21795F453CA27"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "72C91BBDE9BEC6C4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "51962C18717D1A39"
+				item: { count: 1, id: "simplyswords:iron_spear" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "6A719CDD4F7B9EF5"
+			rewards: [
+				{
+					count: 8
+					id: "52C59E26B999A930"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "28BABC0A5DCCC25B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "7997441BCF736559"
+				item: { count: 1, id: "simplyswords:iron_glaive" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "71CC5034D85C0E10"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "712372E60AB21C8F"
+					type: "random"
+				}
+				{
+					id: "0C0528FF8E55EC72"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "70CEE04EBA257B4F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "23BF460D4EDCBF81"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6DF8222466B3A69D"
+					type: "random"
+				}
+				{
+					id: "54896084762C3213"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "2E20C0D151FD43D0"
+				item: { count: 1, id: "simplyswords:runic_katana" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "02292D797BAB7908"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0E2158276B0DBDF1"
+					type: "random"
+				}
+				{
+					id: "50A05E1354A71A1B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "45F52DA06EFCEB02"
+				item: { count: 1, id: "simplyswords:dormant_relic" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "190070A71A382DE2"
+			rewards: [
+				{
+					count: 12
+					id: "215A4ADBD1A0CFB1"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "02EC451680A08DC7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "455083FB433E1B5F"
+				item: { count: 1, id: "magistuarmory:iron_kiteshield" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "3BD143AD4A4C9F60"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7254DCD22C6FD092"
+					type: "random"
+				}
+				{
+					id: "7C656C147BC0412D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "437804DCC8E82E53"
+				item: { count: 1, id: "magistuarmory:iron_concavehalberd" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "353082FDE8D77497"
+			optional: true
+			rewards: [{
+				id: "06A132FA18672FC7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7EE0E05D31BC1356"
+				item: { count: 1, id: "magistuarmory:iron_chivalrylance" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "7D6944AC1BB4EB6B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "75483BB14778FEFF"
+					type: "random"
+				}
+				{
+					id: "3A4EDEC42921444E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "05E501FF647AD50A"
+				item: { count: 1, id: "magistuarmory:kastenbrust_chestplate" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "57AA38A658A0DA2F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4D849ED1F5B75703"
+					type: "random"
+				}
+				{
+					id: "60C91567C3AF730C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "18F8AB6C9A1A0095"
+				item: { count: 1, id: "artifacts:mimic_spawn_egg" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "7F4263985D6E8A3F"
+			rewards: [
+				{
+					id: "7B24129BA4116226"
+					item: {
+						count: 1
+						id: "artifacts:cloud_in_a_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "4A4571D1B1EAB2A9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "72FE0A1804830918"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "2098860531754230"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6B16D1E8345334D6"
+					type: "random"
+				}
+				{
+					id: "10585FAA46A2983E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "0C730D85DC8830DD"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "0A5081B47EA68A8A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7EB516B0D7FD3982"
+					type: "choice"
+				}
+				{
+					id: "089341CF37EF07B6"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "minecraft:zombie"
+					id: "21CF0311792CDF90"
+					type: "kill"
+					value: 100L
+				}
+				{
+					entity: "minecraft:skeleton"
+					id: "530F8E2CA7F94D9D"
+					type: "kill"
+					value: 50L
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,431 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "01_start"
+	group: ""
+	icon: {
+		id: "minecraft:campfire"
+	}
+	id: "23375DB8C7CFACC7"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "32BC0A3B7CDA512C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "03C91E9698668ACA"
+					type: "random"
+				}
+				{
+					id: "2DC34F5C66D6195B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "78F16075EFE22D3B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7A3D201AE697DF50"
+			rewards: [
+				{
+					count: 16
+					id: "1DE2E934E60545DC"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "2E7889EAA3298362"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "49003BAB9B7BA161"
+				item: { count: 1, id: "minecraft:crafting_table" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "32F7C902EACE13E0"
+			rewards: [{
+				id: "756463B87EAC151D"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0EF9C2A01C3F1A24"
+				item: { count: 1, id: "minecraft:stone_pickaxe" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "4F20D1B4E93A1BFA"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1A24AAD681D80E69"
+					type: "random"
+				}
+				{
+					id: "0BEC5A14F5EF8AAB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 5L
+				id: "48AB858A28FC41D0"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "17453D35EB032EC4"
+			rewards: [
+				{
+					id: "4A3819BB54C10A69"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "70EDF5C2BC84A1D9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 3L
+				id: "7C15F66706C3B107"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "090D1B19C9F9F24B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "425EEF9A135EC96C"
+					type: "random"
+				}
+				{
+					id: "1D9A95BE99D6CE52"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				count: 16L
+				id: "6D088F3F661639BC"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			id: "3FF7DC365670F321"
+			rewards: [
+				{
+					id: "005C9B696266A1BA"
+					item: {
+						count: 1
+						id: "minecraft:white_bed"
+					}
+					type: "item"
+				}
+				{
+					id: "29C5B19018382F65"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "143543B1BC603AB6"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "36539BD4C8C0B307"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "49DEF0AC29DFE2E7"
+					type: "random"
+				}
+				{
+					id: "7D3158B4FC93C0EB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "16B60BD20F5A675D"
+				item: { count: 1, id: "farmersdelight:cooking_pot" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "09C59BAED9DDECE1"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7F2A6EC1DD144394"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "22AFA3C76030E09C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "7B97466C3C357242"
+				item: { count: 1, id: "farmersdelight:flint_knife" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "725C25269CAEDCDA"
+			rewards: [
+				{
+					count: 8
+					id: "375CB25F2E41F756"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "605514A954C249A7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "4D929D989EA213BF"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "2C40B37B0FEEF882"
+			rewards: [
+				{
+					id: "4E4EA533EECB14C8"
+					item: {
+						count: 1
+						id: "minecraft:map"
+					}
+					type: "item"
+				}
+				{
+					id: "64FDCCEAED0E7943"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "17DDF7A186B3E7C1"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "33995A914C65F3B1"
+			rewards: [
+				{
+					count: 4
+					id: "7BB210BAA7104389"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F3C326B378D479A"
+					type: "random"
+				}
+				{
+					id: "1B03FC5483DAD7D8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "0229D55410591F53"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "5B9A686FA21DC37D"
+			rewards: [
+				{
+					id: "642D7BBEC33A7D94"
+					item: {
+						count: 1
+						id: "waystones:warp_stone"
+					}
+					type: "item"
+				}
+				{
+					id: "171E3E2B8EABAF46"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "35C9F2FDF9F77B2D"
+				item: { count: 1, id: "waystones:waystone" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "73EA4CE0AFCA78B2"
+			optional: true
+			rewards: [{
+				id: "596F8332A8FB24ED"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "233FD7D1F3EF2EBA"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "7D235BC0A90322EE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "353BE489A4DC9136"
+					type: "random"
+				}
+				{
+					id: "1C9514106FFF6F4D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "7B25964CEC5D8E23"
+				type: "kill"
+				value: 20L
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "5F2CD2F12594F260"
+			rewards: [
+				{
+					count: 32
+					id: "059D957AEEAB2242"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+				{
+					id: "6932E8DF19A958D0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3F3EC1D00F2A3F19"
+					item: { count: 1, id: "minecraft:shield" }
+					type: "item"
+				}
+				{
+					id: "36294BD492697200"
+					item: { count: 1, id: "minecraft:iron_sword" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			id: "5866CB1CC171AB73"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "04C3021EE28B6A8E"
+					type: "choice"
+				}
+				{
+					description: "Смотри вкладки слева: технологии, магия, приключения, колония"
+					id: "50B4082969634C51"
+					type: "toast"
+				}
+				{
+					id: "3319DACF9DFEFFEC"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "11BB420C5D3599C0"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+}

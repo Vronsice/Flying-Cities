@@ -1,0 +1,8 @@
+name = "Weeder Continued"
+filename = "weeder-1.3.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=19kZ8qlpfIhsa-ZTcezPHq8q5DPIrLmhD&export=download&confirm=t"
+hash-format = "sha512"
+hash = "f7a8e9df7ea3c17627a785c65f9fe94af28887f5067aa24ae59fde9b96825f88888a97ae5cb3eb0d4149eaccc62a6d192e49bcfa49cc4308e8f11b3d209705d1"

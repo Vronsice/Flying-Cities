@@ -1,0 +1,8 @@
+name = "Create: Alcohol Industry"
+filename = "alcohol_industry-2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DK0udKSN/versions/as7JJdxC/alcohol_industry-2.1.jar"
+hash-format = "sha512"
+hash = "5b9a48b827a2712bfe60174990b5508e6d78ff76e49934f3047186c94940efb1601159641b909574b21a9a09459a71be6e35d17d160dda6c726c67ae93566af9"

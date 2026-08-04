@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "aeronautics:propeller_bearing"
+	}
+	id: "6EA00BFEAC873866"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ id: "22DDB50EB910692E", item: { count: 1, id: "aeronautics:aviators_goggles" } }
+		{ id: "1AAD7E704D3B7DBA", item: { count: 1, id: "aeronautics:gyroscopic_propeller_bearing" } }
+		{ id: "4B921B638091E871", item: { count: 1, id: "create:copper_backtank" } }
+		{
+			count: 8
+			id: "25A7B92527636C85"
+			item: {
+				count: 1
+				id: "aeronautics:pearlescent_levitite"
+			}
+		}
+	]
+}

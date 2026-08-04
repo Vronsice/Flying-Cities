@@ -1,0 +1,438 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "22_soul"
+	group: ""
+	icon: {
+		id: "malum:crude_scythe"
+	}
+	id: "02E7C87A400C414A"
+	order_index: 12
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "21F4AABFFE6490A6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6FDCFC5DD36755EE"
+					type: "random"
+				}
+				{
+					id: "2422359FE3CFF486"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "345BBC0AFE73D658"
+				item: { count: 1, id: "malum:crude_scythe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "239429973B66E2C5"
+			rewards: [
+				{
+					count: 8
+					id: "7F47ED4D9A57A7D6"
+					item: {
+						count: 1
+						id: "malum:arcane_spirit"
+					}
+					type: "item"
+				}
+				{
+					id: "15E37A1A09D16381"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1FBE83D1CF824C98"
+					item: { count: 1, id: "malum:arcane_spirit" }
+					type: "item"
+				}
+				{
+					entity: "minecraft:zombie"
+					id: "7AC67B769BE14A5B"
+					type: "kill"
+					value: 30L
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "4421DB15B38879FC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "14AB7B221E3F57B2"
+					type: "random"
+				}
+				{
+					id: "3BDFF395298CE4B3"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "74F7AADDCE64652C"
+				item: { count: 1, id: "malum:spirit_altar" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "3CCD725ADA08BBAC"
+			rewards: [
+				{
+					count: 8
+					id: "46613C43144774B2"
+					item: {
+						count: 1
+						id: "malum:refined_soulstone"
+					}
+					type: "item"
+				}
+				{
+					id: "38F7C2197068CBD6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "58D6946EFA7EA6CA"
+				item: { count: 1, id: "malum:refined_soulstone" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "2FF51877E258AC93"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2E985232D0570AB2"
+					type: "random"
+				}
+				{
+					id: "34CFB9E1EAC6DB3A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				count: 4L
+				id: "0A5681AB647DC837"
+				item: { count: 1, id: "malum:soul_stained_steel_ingot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "53AC6C7D85E7DDA1"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "55101A5C1AB662C1"
+					type: "random"
+				}
+				{
+					id: "16E5D85A76AB7602"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "1B8572201D3066DC"
+				item: { count: 1, id: "malum:soul_stained_steel_sword" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "4CDC120BBFAC294F"
+			optional: true
+			rewards: [{
+				id: "6763480F52FDA829"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "38202E5110D96924"
+				item: { count: 1, id: "malum:soul_stained_steel_helmet" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			id: "50F91BE97AB7AE75"
+			rewards: [{
+				id: "484257FF13FC1D2B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2D4F4142257D5235"
+				item: { count: 1, id: "malum:spirit_crucible" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "4D05306ED4B09F72"
+			optional: true
+			rewards: [
+				{
+					id: "0719B11EF2B9E9B5"
+					item: {
+						count: 1
+						id: "malum:brilliant_obelisk"
+					}
+					type: "item"
+				}
+				{
+					id: "5DADCB2AC66EE164"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "2852576612EB2B16"
+				item: { count: 1, id: "malum:runewood_obelisk" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "5293BA1EF45CA308"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2FE382F94155C8A0"
+					type: "random"
+				}
+				{
+					id: "4118613862C589F9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "5EE16CBC6DC43D20"
+				item: { count: 1, id: "malum:ritual_plinth" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			id: "4EDCC02C94EF2923"
+			rewards: [{
+				id: "4696B9019F272D72"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "659875C01E7CB8F8"
+				item: { count: 1, id: "theurgy:divination_rod_t1" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "11AFFC0EDDDB1D83"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "132501E9F8AE17CB"
+					type: "random"
+				}
+				{
+					id: "6A0FF5C6AD3545D4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "522CE4D7E4029C20"
+				item: { count: 1, id: "theurgy:divination_rod_t2" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			id: "539319EE5EAF25A5"
+			rewards: [
+				{
+					id: "231D7122B75495C2"
+					item: {
+						components: {
+							"ftbquests:missing_item": "8x theurgy:alchemical_salt"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "3A57ABB2CFBE6819"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "0105267A0F74B08F"
+				item: { count: 1, id: "theurgy:calcination_oven" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "2A4BF76BA034BD35"
+			rewards: [{
+				id: "20259DD193D45E3C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "020367E2E6B49F65"
+				item: { count: 1, id: "theurgy:liquefaction_cauldron" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "1CFE437673C4033D"
+			rewards: [
+				{
+					count: 2
+					id: "7C1B6AAAE8B58338"
+					item: {
+						count: 1
+						id: "theurgy:mercury_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "2A91F95D86AFADBB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "0A401CE8D1B4555B"
+				item: { }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "631188F1556A17FD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "31B0ABB043709749"
+					type: "random"
+				}
+				{
+					id: "7138F2C9A3796D89"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "466BB3EE1F83A0B7"
+				item: { count: 1, id: "theurgy:incubator" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			id: "34806FE34018C320"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5A06500F2FC02697"
+					type: "random"
+				}
+				{
+					id: "3ABAF748DA13EED9"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "369D89102587566D"
+				item: { count: 1, id: "theurgy:reformation_target_pedestal" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			id: "5B44BE3B6E4CF630"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "318609719F27B3FF"
+					type: "random"
+				}
+				{
+					id: "3E88F1D21708BEA1"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "7BE4A59EFA8719C6"
+					item: { count: 1, id: "malum:soul_stained_steel_ingot" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "58CDE9515E8924EF"
+					item: { count: 1, id: "theurgy:mercury_crystal" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Летающие Города — установка</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; padding:2rem 1rem; background:#12151c; color:#e6e9ef;
+         font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:640px; margin:0 auto; }
+  h1 { font-size:1.7rem; margin:0 0 .2rem; }
+  .ver { color:#8b93a7; font-size:.9rem; margin-bottom:2rem; }
+  .dl { display:block; text-align:center; background:#3b82f6; color:#fff;
+         text-decoration:none; padding:1rem; border-radius:10px;
+         font-size:1.15rem; font-weight:600; margin:1.5rem 0 .4rem; }
+  .dl:hover { background:#2f6fd8; }
+  .hint { text-align:center; color:#8b93a7; font-size:.85rem; margin-bottom:2rem; }
+  ol { padding-left:1.2rem; }
+  li { margin:.7rem 0; }
+  code { background:#1e2430; padding:.15rem .4rem; border-radius:4px;
+          font-size:.9em; word-break:break-all; }
+  .note { background:#1a1f2b; border-left:3px solid #3b82f6;
+           padding:.9rem 1rem; border-radius:0 8px 8px 0; margin:1.5rem 0; }
+  .warn { border-left-color:#eab308; }
+  h2 { font-size:1.05rem; margin:2rem 0 .5rem; color:#c7cedd; }
+</style>
+</head>
+<body><main>
+<h1>Летающие Города</h1>
+<div class="ver">Сборка версии 1.5.71 · Minecraft 1.21.1</div>
+
+<a class="dl" href="FlyingCities-AutoUpdate.zip">Скачать сборку (3.7 МБ)</a>
+<div class="hint">Файл маленький — моды докачаются сами при первом запуске</div>
+
+<h2>Как установить</h2>
+<ol>
+  <li>Скачай файл кнопкой выше.</li>
+  <li>Открой <b>PineconeMC</b> → <b>Добавить экземпляр</b> → слева <b>Импорт</b>.</li>
+  <li>Нажми <b>Обзор</b>, выбери скачанный файл → <b>OK</b>.</li>
+  <li>Выбери появившуюся сборку и жми <b>Играть</b>.</li>
+</ol>
+
+<div class="note">
+  При первом запуске мелькнёт окно загрузки — скачаются моды, русификация
+  и квесты. Это пара минут. Дальше сборка <b>обновляется сама</b>: просто
+  запускай игру, ничего качать вручную больше не нужно.
+</div>
+
+<h2>Как зайти на сервер</h2>
+<p>Сервер уже прописан в списке — открой <b>Сетевая игра</b> и заходи.
+Если списка нет, добавь вручную:<br>
+<code>45.138.173.226:25837</code></p>
+<p>Сервер работает круглосуточно на хостинге, компьютер Markich для игры
+больше включать не нужно.</p>
+
+<div class="note warn">
+  <b>Если старая сборка уже стоит</b> — удали её в лаунчере перед импортом,
+  иначе получится две.
+</div>
+
+<h2>Если игра не обновляется</h2>
+<p>Признаки: при запуске пишет «Failed to download pack.toml», или сервер
+не пускает и показывает список модов, которых «нет на стороне клиента».
+Значит установленная сборка ищет обновления по старому адресу.</p>
+
+<a class="dl" href="fix-updates.bat">Скачать починку и запустить</a>
+<div class="hint">Двойной клик — сама найдёт сборку и всё исправит.
+Настройки, миры и раскладка клавиш останутся на месте</div>
+
+<div class="note">
+  Браузер может предупредить, что файл опасен — это обычное предупреждение
+  для любого <code>.bat</code>, надо выбрать «Сохранить» или «Оставить».
+  Имя скачанного файла не важно.
+</div>
+
+<h2>Настроить игру под свой компьютер</h2>
+<p>Скачай и запусти — скрипт сам посмотрит процессор, память, видеокарту и
+частоту монитора и выставит под них память Java, ограничение кадров и
+дальность прорисовки Distant Horizons. Шейдеры и твои личные настройки
+не трогает.</p>
+<a class="dl" href="tune.bat">Настроить игру автоматически</a>
+<div class="hint">Перед запуском закрой лаунчер и игру. Прежние настройки
+сохраняются рядом с пометкой <code>.bak-tune</code></div>
+
+<p style="margin-top:1.5rem">Если нужно просто снять характеристики и отправить
+их хосту:</p>
+<a class="dl" href="specs.bat">Собрать характеристики компьютера</a>
+<div class="hint">Двойной клик, полминуты, ничего вводить не нужно</div>
+
+<h2>Если что-то не так</h2>
+<p>Ноутбук хоста должен быть включён — с него идут и обновления, и сервер.
+Если при запуске пишет «нет связи с ноутом хоста» — напиши ему.</p>
+</main></body>
+</html>

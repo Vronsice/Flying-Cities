@@ -1,0 +1,8 @@
+name = "MineColonies"
+filename = "minecolonies-1.1.1319-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=1kVsg2egiANM3wdhSV1TfDdg4o9z0HhFF&export=download&confirm=t"
+hash-format = "sha512"
+hash = "17ea76107b2d2c3e505352b41f8610c7f59cd45f4c65702aa4a5f5f2bac93f40f022150801feb53d92b3fa5198646c5374010e9901f8c51b52e1c3b978c7259e"

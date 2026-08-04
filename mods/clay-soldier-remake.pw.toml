@@ -1,0 +1,8 @@
+name = "Clay Soldier Remake"
+filename = "csr-neoforge-1.21.1-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=1GKBxed6eBGnXTnIKRbn-qXH2Xi69S69O&export=download&confirm=t"
+hash-format = "sha512"
+hash = "f4992e0f9f8aa01e4471bd6097ee38cc0f0f656e26d2f9773fef78525614eb8800e72b53177b6a4ecaa16a3803a828511301a902e1a245d8fd497e684cc641a2"

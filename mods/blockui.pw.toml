@@ -1,0 +1,8 @@
+name = "BlockUI"
+filename = "blockui-1.0.209-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://ldtteam.jfrog.io/artifactory/modding/com/ldtteam/blockui/1.0.209-1.21.1/blockui-1.0.209-1.21.1.jar"
+hash-format = "sha512"
+hash = "4b1795245d3864d66f01145fdf8cd06a9c6893486dafdabf5f3e8090dc1f499d7011163f062dbb733a1a0826340699b656f7e0342ceb523a3780cfa627881ae2"

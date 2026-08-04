@@ -1,0 +1,8 @@
+name = "FTB Quests"
+filename = "ftb-quests-neoforge-2101.1.27.jar"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=1P_X1GB2Mkm3EkKtFTBImR93_rz_QsEHh&export=download&confirm=t"
+hash-format = "sha512"
+hash = "d71fb8f566cd588aa5d082c3773554b8e4da1fddd65261d3942a2ba4bf6e8e716b2cad0530d979421066045b9c633ca1ddbdda1a85a3c7fd08f293dee1923022"

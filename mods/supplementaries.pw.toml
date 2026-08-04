@@ -1,0 +1,8 @@
+name = "Supplementaries"
+filename = "supplementaries-neoforge-1.21.1-3.8.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/Ud6brJoG/supplementaries-neoforge-1.21.1-3.8.2.jar"
+hash-format = "sha512"
+hash = "fcbca57f442d3aecd9f8839046d8e1162fdc028525b30fabfec32ec3893386724c444b4df03c04be216a109d671f2af301ed7b02d5c7eecfcde4865d55d487a1"

@@ -1,0 +1,404 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "20_ars"
+	group: ""
+	icon: {
+		id: "ars_nouveau:novice_spell_book"
+	}
+	id: "475145F9920C43A4"
+	order_index: 2
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "32845221C00C22CC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "291214EF903D00B7"
+					type: "random"
+				}
+				{
+					id: "7B31906A64D78430"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "4A85DC10829A41A8"
+				item: { count: 1, id: "ars_nouveau:worn_notebook" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "676D38C934039AAA"
+			rewards: [
+				{
+					count: 8
+					id: "01F59BA11558BE11"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "412BF529B454EDBC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "7D1326A3EAEC76C7"
+				item: { count: 1, id: "ars_nouveau:source_gem" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "4BA51ED2C7EB10CF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1DF5741ED1C8BEDD"
+					type: "random"
+				}
+				{
+					id: "51B55C7E48BF66C4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "61739E8F64B9D8EA"
+				item: { count: 1, id: "ars_nouveau:imbuement_chamber" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "69EAD20EF0B06DD0"
+			rewards: [
+				{
+					count: 4
+					id: "0F68083DBBF132B0"
+					item: {
+						count: 1
+						id: "ars_nouveau:blank_glyph"
+					}
+					type: "item"
+				}
+				{
+					id: "1469C9A8FFEDEE76"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "1E095C54C7745DE8"
+				item: { count: 1, id: "ars_nouveau:novice_spell_book" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "4DB88F4318AC64D5"
+			rewards: [
+				{
+					count: 8
+					id: "50AB735A6493D7DA"
+					item: {
+						count: 1
+						id: "ars_nouveau:blank_glyph"
+					}
+					type: "item"
+				}
+				{
+					id: "324B3774D2327F34"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "1FA64BC7AF19A748"
+				item: { count: 1, id: "ars_nouveau:scribes_table" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "7BC39EF69ADAB874"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "26B07B4FE1BD3EEA"
+					type: "random"
+				}
+				{
+					id: "2E821DFF0BF3BD94"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "453F2403A99FF091"
+					item: { count: 1, id: "ars_nouveau:glyph_break" }
+					type: "item"
+				}
+				{
+					id: "5F148BB52F8CB055"
+					item: { count: 1, id: "ars_nouveau:glyph_amplify" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "5D1B6920DC2D732C"
+			rewards: [
+				{
+					id: "460F70A945948C66"
+					item: {
+						count: 1
+						id: "ars_nouveau:arcane_core"
+					}
+					type: "item"
+				}
+				{
+					id: "658E915D62E34B65"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "58385415AD4F2442"
+				item: { count: 1, id: "ars_nouveau:enchanting_apparatus" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "1A740C64F103F59A"
+			rewards: [
+				{
+					count: 16
+					id: "30A8A7B6A5D83C22"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "483BFB3A1888A697"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "469D4DCEF35F54DF"
+				item: { count: 1, id: "ars_nouveau:agronomic_sourcelink" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "255D3D410A458E71"
+			rewards: [
+				{
+					count: 2
+					id: "75DB204DD8852F83"
+					item: {
+						count: 1
+						id: "ars_nouveau:brazier_relay"
+					}
+					type: "item"
+				}
+				{
+					id: "0F73931B90E921D1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "2A88A821D5841D8D"
+				item: { count: 1, id: "ars_nouveau:source_jar" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "5284D569D48EF0F5"
+			rewards: [{
+				id: "7007FB8813A61EA2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2CD7071DCFB355EA"
+				item: { count: 1, id: "ars_nouveau:starbuncle_charm" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "07AE474E115C4203"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "561434B79DB0CFA6"
+					type: "random"
+				}
+				{
+					id: "64988B95DAEC9F21"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "2B3063B15B390E8D"
+				item: { count: 1, id: "ars_nouveau:drygmy_charm" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			id: "704EF47361EDD6C1"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "62DC7948B4040508"
+					type: "random"
+				}
+				{
+					id: "3AEC4CEBB69B2DCF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "420AC29EC6A51AC8"
+				item: { count: 1, id: "ars_nouveau:whirlisprig_charm" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			id: "2C2C44A3A610F71E"
+			optional: true
+			rewards: [{
+				id: "1B1F7BF3D87AE897"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3CFEB23DB19A8C24"
+				item: { count: 1, id: "ars_nouveau:wixie_charm" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			id: "13E2C6E825007631"
+			rewards: [{
+				id: "627C8CA32BE08ADF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7CF13666DF8B25BE"
+				item: { count: 1, id: "ars_nouveau:apprentice_spell_book" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			id: "0C4DE3A1611B1DB6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0ABB9AC5F0B5D184"
+					type: "random"
+				}
+				{
+					id: "4AADE4D097F62E17"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "3CE75CB3D4731645"
+				item: { count: 1, id: "ars_nouveau:archmage_spell_book" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "6B9E0E8D5485C2F2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "617B958920896425"
+					type: "random"
+				}
+				{
+					id: "077F0ABAFF179ACA"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "730CA78685A7BC58"
+				item: { count: 1, id: "ars_nouveau:ritual_flight" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "79F20447CDB3CB4E"
+			optional: true
+			rewards: [{
+				id: "6B3F3CD3AA14608C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "26F12A0FAF2678A6"
+				item: { count: 1, id: "ars_nouveau:ritual_cloudshaping" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+}

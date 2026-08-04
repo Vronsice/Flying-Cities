@@ -1,0 +1,237 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "13_redstone"
+	group: ""
+	icon: {
+		id: "projectred_core:electrotine_ingot"
+	}
+	id: "2D598118C7B6B467"
+	order_index: 16
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "537CFBA9F2ADA95F"
+			rewards: [{
+				id: "0F777FF179F21642"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "1B27120F505605A7"
+				item: { count: 1, id: "projectred_core:electrotine_dust" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "15CD3D2A9DC98ED6"
+			rewards: [
+				{
+					count: 16
+					id: "08BEFAD97694480B"
+					item: {
+						count: 1
+						id: "projectred_transmission:red_alloy_wire"
+					}
+					type: "item"
+				}
+				{
+					id: "0B42A14436CEB9BD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "5A83AE999D4555EE"
+				item: { count: 1, id: "projectred_transmission:red_alloy_wire" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "4E696F7A21829792"
+			rewards: [{
+				id: "71D7BB8D1541E147"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				count: 8L
+				id: "19C5E2C513189C52"
+				item: { count: 1, id: "projectred_transmission:white_insulated_wire" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "09A3D259A4B6D2A6"
+			rewards: [
+				{
+					count: 4
+					id: "114200377F09BACE"
+					item: {
+						count: 1
+						id: "projectred_core:bundled_plate"
+					}
+					type: "item"
+				}
+				{
+					id: "6B302D4198AA6B5B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				count: 4L
+				id: "3C08CEA67121A92E"
+				item: { count: 1, id: "projectred_transmission:white_bundled_wire" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "39DE3C5DA9052316"
+			rewards: [
+				{
+					id: "7D2397C5999ACB69"
+					item: {
+						count: 1
+						id: "projectred_integration:or_gate"
+					}
+					type: "item"
+				}
+				{
+					id: "256C84BE1C99AFEE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "599AB7F0D102DD90"
+				item: { count: 1, id: "projectred_integration:and_gate" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "22B8F42CBBA9A26C"
+			optional: true
+			rewards: [
+				{
+					id: "6AF34C1CFD67117C"
+					item: {
+						count: 1
+						id: "projectred_integration:counter_gate"
+					}
+					type: "item"
+				}
+				{
+					id: "00F3E8954C1C374C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "34B1B9CB8944C05E"
+				item: { count: 1, id: "projectred_integration:sequencer_gate" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "528646525F7B4907"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1A3C30C77DD21547"
+					type: "random"
+				}
+				{
+					id: "4697C8ACA995F598"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "21CA60D9EAB67F10"
+				item: { count: 1, id: "projectred_fabrication:ic_workbench" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "4FB15BD236A2A2FA"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5F2F2B1FC3A88028"
+					item: {
+						count: 1
+						id: "projectred_core:white_illumar"
+					}
+					type: "item"
+				}
+				{
+					id: "37CBEDBF0E1CDC4D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "364451976F77E835"
+				item: { count: 1, id: "projectred_illumination:white_illumar_lamp" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "14594BE1397A5456"
+			optional: true
+			rewards: [{
+				id: "66BB7C1F9D554BD3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "753C7FB63AA54E71"
+				item: { count: 1, id: "projectred_expansion:battery_box" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "02C2F3C010C3E6C9"
+			optional: true
+			rewards: [{
+				id: "4126A666E459548E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1AAC9D490315EDA8"
+				item: { count: 1, id: "projectred_expansion:frame_motor" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+	]
+}

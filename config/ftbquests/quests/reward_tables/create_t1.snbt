@@ -1,0 +1,74 @@
+{
+	icon: {
+		id: "create:andesite_alloy"
+	}
+	id: "1E2B1B1FB6C45EE4"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{
+			count: 8
+			id: "2ACA48D37FAAE86C"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 4
+			id: "35D14580EA39AA12"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "5DCF1410DF132A33"
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "02F41F8AF84B8988"
+			item: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 2
+			id: "2011AA5E99AFA78F"
+			item: {
+				count: 1
+				id: "create:belt_connector"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "5ABC6955B862EE70"
+			item: {
+				count: 1
+				id: "create:zinc_ingot"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "4D300C3A29084A7B"
+			item: {
+				count: 1
+				id: "create:andesite_casing"
+			}
+			weight: 6.0f
+		}
+	]
+	use_title: true
+}

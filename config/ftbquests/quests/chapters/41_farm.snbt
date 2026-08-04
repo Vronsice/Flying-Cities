@@ -1,0 +1,410 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "41_farm"
+	group: ""
+	icon: {
+		id: "farmersdelight:cabbage"
+	}
+	id: "0BEC48A14491C9AA"
+	order_index: 9
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5A50289EAB833CB8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3C77DEC9E4D7C910"
+					type: "random"
+				}
+				{
+					id: "7D010A2BB25D2F15"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "35079005921E3063"
+				item: { count: 1, id: "farmersdelight:cutting_board" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "29A70FBCD8F3A6C5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "20030E89BA3CE207"
+					type: "random"
+				}
+				{
+					id: "5C78E174863250F7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "59032E2C5516A0FC"
+					item: { count: 1, id: "farmersdelight:cabbage" }
+					type: "item"
+				}
+				{
+					id: "3198A269E94BB732"
+					item: { count: 1, id: "farmersdelight:tomato" }
+					type: "item"
+				}
+				{
+					id: "4D9BEE518E798805"
+					item: { count: 1, id: "farmersdelight:onion" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "4AFC81C7F42E41DB"
+			rewards: [
+				{
+					count: 4
+					id: "0FCFE3ADC2348F40"
+					item: {
+						count: 1
+						id: "farmersdelight:hamburger"
+					}
+					type: "item"
+				}
+				{
+					id: "51D8DB42920EB641"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "010F261786C1AE60"
+				item: { count: 1, id: "farmersdelight:stove" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "38725493E384C2C8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6252322875419718"
+					type: "random"
+				}
+				{
+					id: "358AA3521FFFB3F2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "0F13CB1D85ADAE79"
+				item: { count: 1, id: "farmersdelight:roast_chicken_block" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "532BF849D2B86F75"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "1F180837FB8A45A8"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "6AC7073CD20793CD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "225428E0BA19D773"
+				item: { count: 1, id: "farmersdelight:rich_soil" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "3AB8C0392062B179"
+			rewards: [
+				{
+					count: 8
+					id: "33AE5703289FEAE1"
+					item: {
+						count: 1
+						id: "minecraft:honeycomb"
+					}
+					type: "item"
+				}
+				{
+					id: "4CF079F99744AFC5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "6A84748B86AD9DB9"
+				item: { count: 1, id: "productivebees:advanced_oak_beehive" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "40AB6DF6CD1DD02A"
+			rewards: [
+				{
+					count: 2
+					id: "0473A3F2C6A2AF23"
+					item: {
+						count: 1
+						id: "productivebees:bee_cage"
+					}
+					type: "item"
+				}
+				{
+					id: "1CC7E35A67DACB75"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "7E18488F9647083D"
+				item: { count: 1, id: "productivebees:bee_cage" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "029AB6A3ACA2DD93"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6C93AAC425F6ECB6"
+					type: "random"
+				}
+				{
+					id: "2164207323E1E25B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "7E752A7E33C4608E"
+				item: { count: 1, id: "productivebees:centrifuge" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "19F22BF6E672F430"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6F81B5B7E1334414"
+					type: "random"
+				}
+				{
+					id: "04506E9A438609CA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "1FFCE887D7D3592B"
+				item: { count: 1, id: "productivebees:configurable_honeycomb" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "2A0A7C94E75D9BEF"
+			optional: true
+			rewards: [{
+				id: "48826A13CE87AE6C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0184C6C7706F9741"
+				item: { count: 1, id: "productivebees:incubator" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			id: "0422EC175552767B"
+			rewards: [
+				{
+					count: 16
+					id: "6B37BD58107B8389"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "0FF2A4A14F046021"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "24F6E54110EE3FCF"
+				item: { count: 1, id: "mysticalagriculture:inferium_essence" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			id: "0F609A455D98B9DF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "51562045CC99F7AF"
+					type: "random"
+				}
+				{
+					id: "6ADD662BC9EA7B49"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "48633A39CEB7CD09"
+				item: { count: 1, id: "mysticalagriculture:infusion_altar" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "3BA00CAD94AB6217"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "528D1AAF46665006"
+					type: "random"
+				}
+				{
+					id: "064D2FFA028F6DD1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "760FD178C0ED6668"
+				item: { count: 1, id: "mysticalagriculture:iron_seeds" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "24A8333C06E4F28B"
+			rewards: [
+				{
+					count: 4
+					id: "686141E75F41137A"
+					item: {
+						count: 1
+						id: "mysticalagriculture:tertium_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "43323083D1A4F9D2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "73F0D99D56FAC279"
+				item: { count: 1, id: "mysticalagriculture:prudentium_essence" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "4C3A9AC5AC1AD732"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3BC7CE2584BA98DB"
+					type: "random"
+				}
+				{
+					id: "5726E0807AA8139C"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				count: 4L
+				id: "0A8728B98611E970"
+				item: { count: 1, id: "mysticalagriculture:supremium_essence" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			id: "6899DF5C2A822BDC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4457FFE10EAA7E46"
+					type: "random"
+				}
+				{
+					id: "759655299FC88435"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4A4B18E5D74CFDF4"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 2.0d
+		}
+	]
+}

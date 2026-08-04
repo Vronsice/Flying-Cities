@@ -1,0 +1,8 @@
+name = "FTB Teams"
+filename = "ftb-teams-neoforge-2101.1.10.jar"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=12F0NX5J1ASHcIZrTzazJz0EgD4u0yVYn&export=download&confirm=t"
+hash-format = "sha512"
+hash = "203269a3ef53b47f497ab621527c78e7ff1912c488cab9247d68df5fb01f6212530f9929599befca302889257bf3cd6dba9b9ee9070f1ef51785f1e44774639f"

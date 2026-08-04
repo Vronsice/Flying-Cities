@@ -1,0 +1,74 @@
+{
+	icon: {
+		id: "ars_nouveau:source_gem"
+	}
+	id: "6290BB803BFC754C"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{
+			count: 8
+			id: "0D6B73DA2FB5096E"
+			item: {
+				count: 1
+				id: "ars_nouveau:source_gem"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 16
+			id: "4B0001631AEA9090"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 8
+			id: "69301A674BCA2174"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 4
+			id: "0822DA97C7BEB0BF"
+			item: {
+				count: 1
+				id: "ars_nouveau:magebloom_fiber"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 12
+			id: "6FCC14564FF439CD"
+			item: {
+				count: 1
+				id: "occultism:otherstone"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "50CB2E6242AE968C"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:arcane_crystal"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "22AF16959477BABE"
+			item: {
+				count: 1
+				id: "malum:refined_soulstone"
+			}
+			weight: 8.0f
+		}
+	]
+	use_title: true
+}

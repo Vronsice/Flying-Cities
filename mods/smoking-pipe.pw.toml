@@ -1,0 +1,8 @@
+name = "Smoking Pipe"
+filename = "smokingpipe-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=1Rn5nF6UeH1Hq3f2vfSxTIjky_VlzeKiX&export=download&confirm=t"
+hash-format = "sha512"
+hash = "0e403a1fbac1d5864f52ce7b48b11f9f718e14d796402ec8dec81992bb896efe3c4dd1c70d0b7921eb0f794b7d9add91ca7a34594eff4c81810c59483ee9b8fd"

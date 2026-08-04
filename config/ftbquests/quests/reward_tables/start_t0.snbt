@@ -1,0 +1,72 @@
+{
+	icon: {
+		id: "minecraft:bread"
+	}
+	id: "5614D579E21B3639"
+	loot_size: 1
+	order_index: 16
+	rewards: [
+		{
+			count: 6
+			id: "231966D5CDA85897"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 4
+			id: "39F1B0F0D5D270C6"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 15.0f
+		}
+		{
+			count: 32
+			id: "2974A0F16E0670CC"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 12
+			id: "2A6A5528732FF2F6"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 3
+			id: "7F748F1CBB650CA5"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 8.0f
+		}
+		{
+			id: "5F508EED93B45EAC"
+			item: {
+				count: 1
+				id: "farmersdelight:apple_pie"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "302AB85BEF3AA059"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 3.0f
+		}
+	]
+	use_title: true
+}

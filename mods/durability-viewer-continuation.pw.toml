@@ -1,0 +1,8 @@
+name = "Durability Viewer Continuation"
+filename = "durabilityviewer-1.1.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/t3pe6TOk/versions/Akx0pRId/durabilityviewer-1.1.2-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "518e9b299d96a52a41fe2f1023bf175264b2304fb09873b4d1c0935dc4428e4a6d817b3c5269d3ef2c3a040112fced85786be3d7daaf3043e9a1a36977e48980"

@@ -1,0 +1,74 @@
+{
+	icon: {
+		id: "farmersdelight:cabbage"
+	}
+	id: "530D0AB24D19FE72"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{
+			count: 4
+			id: "6492971C5D81AD2F"
+			item: {
+				count: 1
+				id: "farmersdelight:cabbage_seeds"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "1610B22EB25E25F6"
+			item: {
+				count: 1
+				id: "farmersdelight:tomato_seeds"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "57924DAE37DDD0E0"
+			item: {
+				count: 1
+				id: "farmersdelight:onion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 8
+			id: "63253F15D436DCED"
+			item: {
+				count: 1
+				id: "farmersdelight:rice"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 16
+			id: "43194698D395B25B"
+			item: {
+				count: 1
+				id: "minecraft:bone_meal"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 4
+			id: "0B9D809EB37878EC"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "6B4B6864EA32A7D2"
+			item: {
+				count: 1
+				id: "mysticalagriculture:inferium_essence"
+			}
+			weight: 10.0f
+		}
+	]
+	use_title: true
+}

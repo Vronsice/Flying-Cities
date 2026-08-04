@@ -1,0 +1,8 @@
+name = "Domum Ornamentum"
+filename = "domum-ornamentum-1.0.231-main.jar"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=1Vfv1z-abbMOxRy4fCP1bLSxExQHpKVzK&export=download&confirm=t"
+hash-format = "sha512"
+hash = "483061574a8452ce6b5b25779431540fc4e444123a987633546b290e9beb03ce094d0bdb80f28fb1dbc2317fd91d1dfbde1c4c0619dbf124768744cb8bc6ea35"

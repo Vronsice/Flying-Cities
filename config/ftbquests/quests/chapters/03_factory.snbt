@@ -1,0 +1,410 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "03_factory"
+	group: ""
+	icon: {
+		id: "create:mechanical_arm"
+	}
+	id: "3A0C25D00F115AE0"
+	order_index: 10
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3EA13AEDF6AF1AA5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "64072A8294072FBF"
+					type: "random"
+				}
+				{
+					id: "6A563FFE0EC9552F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "74A425261AB635DA"
+				item: { count: 1, id: "create:brass_casing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "388F5CBC3036DB02"
+			rewards: [
+				{
+					count: 8
+					id: "08C22E7BAEEFB685"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "767B8A32F9A883A5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "74AAA1BEACA057C2"
+				item: { count: 1, id: "create:brass_tunnel" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "0BD98184C7187CBD"
+			rewards: [
+				{
+					id: "5CB3A9477D2715B4"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+				{
+					id: "5D2A845711F79F41"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "39147CF204EE8F22"
+				item: { count: 1, id: "create:mechanical_arm" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "3D1027872C652BED"
+			optional: true
+			rewards: [
+				{
+					id: "664D33BA32DD1DF4"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:iron_chest"
+					}
+					type: "item"
+				}
+				{
+					id: "483743C045D8BA53"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "6231FAF05503094B"
+				item: { count: 1, id: "create:item_vault" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			id: "196BFAAB67F9A356"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6B4CB15B28494F91"
+					type: "random"
+				}
+				{
+					id: "4D3D5D06753E0BE9"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				count: 5L
+				id: "7958BA46CF98CD01"
+				item: { count: 1, id: "create:mechanical_crafter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "43F6C394C3C5C96B"
+			rewards: [
+				{
+					count: 2
+					id: "06BD52B1B977EC2C"
+					item: {
+						count: 1
+						id: "minecraft:bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "40E0B991E8ACC04D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "4EEC58382EA15831"
+					item: { count: 1, id: "create:mechanical_pump" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3047ACCF7C79B67B"
+					item: { count: 1, id: "create:fluid_tank" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "44246C147EE2A018"
+			rewards: [
+				{
+					count: 4
+					id: "3C997A40E34EFE5E"
+					item: {
+						count: 1
+						id: "create:blaze_cake"
+					}
+					type: "item"
+				}
+				{
+					id: "7F2F066378416B88"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "0771A55CD93BAD43"
+				item: { count: 1, id: "create:steam_engine" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "3B720E6FB2CBC17C"
+			optional: true
+			rewards: [{
+				id: "13DBF913B6035B94"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1623B387C9ECB0E1"
+				item: { count: 1, id: "create:steam_whistle" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "1FE10054A45FC941"
+			rewards: [
+				{
+					count: 4
+					id: "1F219A1332624BBD"
+					item: {
+						count: 1
+						id: "create:railway_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "272953BD52AC941F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 32L
+				id: "193C51557DA4F277"
+				item: { count: 1, id: "create:track" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "2A9DC08CC8F77BDA"
+			rewards: [
+				{
+					count: 2
+					id: "5267FE1FC80FCB79"
+					item: {
+						count: 1
+						id: "create:railway_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "70E1AAF73822F244"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "60A2DB30421A531A"
+				item: { count: 1, id: "create:track_station" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			id: "5B6AB358EB3A94F8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "61D46694129A9841"
+					type: "random"
+				}
+				{
+					id: "513A8ED83106F32A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "5B2A3C1AA7FD50D5"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "594D2C69FC0039BE"
+			rewards: [
+				{
+					count: 4
+					id: "1C190DEA01282C7E"
+					item: {
+						count: 1
+						id: "create:linear_chassis"
+					}
+					type: "item"
+				}
+				{
+					id: "2CC7A51BE344F8C7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "46EA4232673858D0"
+				item: { count: 1, id: "create:mechanical_piston" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "4F7A918A5EAC6D3A"
+			rewards: [
+				{
+					count: 2
+					id: "6C1C8B5098A686D2"
+					item: {
+						count: 1
+						id: "create:super_glue"
+					}
+					type: "item"
+				}
+				{
+					id: "1A4D6468F507FC7B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "30F1C9E96D3C659A"
+				item: { count: 1, id: "create:mechanical_bearing" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "50A602235FBD61E6"
+			optional: true
+			rewards: [
+				{
+					id: "0003ABB687340A11"
+					item: {
+						count: 1
+						id: "create:super_glue"
+					}
+					type: "item"
+				}
+				{
+					id: "07E17FE3FB0FCA4A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "7870276EE37F99A4"
+				item: { count: 1, id: "create:super_glue" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "148B6EB68A217B2A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "64E9DFD5A62B74FD"
+					type: "random"
+				}
+				{
+					description: "Глава IV: Create Aeronautics"
+					id: "5009DF9A3644012A"
+					type: "toast"
+				}
+				{
+					id: "05F15F1F908DA7DB"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					count: 4L
+					id: "5B5EB69D34206E31"
+					item: { count: 1, id: "create:precision_mechanism" }
+					type: "item"
+				}
+				{
+					id: "2AF34A1CE3C7C7B9"
+					item: { count: 1, id: "create:sturdy_sheet" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}

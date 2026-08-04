@@ -1,0 +1,8 @@
+name = "FTB Library"
+filename = "ftb-library-neoforge-2101.1.33.jar"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=1ccZRETkeEduiVgMXl_XfMGAxrz5CXywc&export=download&confirm=t"
+hash-format = "sha512"
+hash = "95bd4cea85f5a750df2efc2fe224c691067afebde454756b590922d75d0145517902c40333eccedf12446f9a92a88ac526b18b62bc6e77e4d9fe65d84c3b8541"

@@ -1,0 +1,73 @@
+{
+	icon: {
+		id: "create:brass_ingot"
+	}
+	id: "18A8EBE4EEA7D17E"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{
+			count: 8
+			id: "40C93D06B38BD284"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 18.0f
+		}
+		{
+			count: 4
+			id: "4AF0122823446355"
+			item: {
+				count: 1
+				id: "create:brass_casing"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 8
+			id: "682390E843907B7F"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 4
+			id: "0D8F4539F90DE50D"
+			item: {
+				count: 1
+				id: "create:electron_tube"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "5C6BE320E0FCA260"
+			item: {
+				count: 1
+				id: "create:sturdy_sheet"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "67D19DDCE04F99B6"
+			item: {
+				count: 1
+				id: "create:blaze_cake"
+			}
+			weight: 8.0f
+		}
+		{
+			id: "0C6410BCA2608F55"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			weight: 4.0f
+		}
+	]
+	use_title: true
+}

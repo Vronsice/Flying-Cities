@@ -1,0 +1,489 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "10_mekanism"
+	group: ""
+	icon: {
+		id: "mekanism:ingot_osmium"
+	}
+	id: "6A30DF67EEE91EFA"
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3DFA9F22E7B5153C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2038F587C09A4B8A"
+					type: "random"
+				}
+				{
+					id: "1D0B7F57C4FF9FC9"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "5FBE71DB68FBF494"
+				item: { count: 1, id: "mekanism:ingot_osmium" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3F87DE3B40C99896"
+			rewards: [
+				{
+					count: 4
+					id: "17C94776616AF74C"
+					item: {
+						count: 1
+						id: "mekanism:ingot_steel"
+					}
+					type: "item"
+				}
+				{
+					id: "3F91DA522BA8731F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "6A833B6BAFEDAB50"
+				item: { count: 1, id: "mekanism:ingot_steel" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "1D93CFAA0D0DD842"
+			rewards: [
+				{
+					count: 8
+					id: "6B9D1F6D340872C7"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					type: "item"
+				}
+				{
+					id: "31E026FF25D8DF2B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				count: 4L
+				id: "2733CB50D4AF9D5D"
+				item: { count: 1, id: "mekanism:basic_control_circuit" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "5A55FE4ED1A0CA6C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5BC45DE7DF4AA001"
+					type: "random"
+				}
+				{
+					id: "20671C34493D643E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "23CB369B4F201B8A"
+				item: { count: 1, id: "mekanism:enrichment_chamber" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "44B71BD8E255EBD6"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "4756F5634085A441"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "0A4681A47C025854"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "21117AF7A0BC4CDF"
+				item: { }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "24B1436C5342DAC3"
+			rewards: [{
+				id: "2D1381E0C4D9F4DF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3EE32C8A2B56AC06"
+				item: { count: 1, id: "mekanism:crusher" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "198C10A2DF9F8F6B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "44AE810A5258AD8D"
+					type: "random"
+				}
+				{
+					id: "2AD330C1EFCEA6F5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "63C7700651D3DEF2"
+				item: { count: 1, id: "mekanism:purification_chamber" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "53D602B7A55F052A"
+			rewards: [
+				{
+					id: "0F30230C43E9DEDD"
+					item: {
+						count: 1
+						id: "mekanism:basic_chemical_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "21523193CDDDE3AE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "6EDE702A4F2D7927"
+				item: { count: 1, id: "mekanism:electrolytic_separator" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "2AC21D55792038E8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4ED39FB92CA37445"
+					type: "random"
+				}
+				{
+					id: "34DADD3834A49A08"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "24E42368C5F647C2"
+				item: { count: 1, id: "mekanism:chemical_injection_chamber" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			id: "19467A57E96F3EFA"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6B68635042E2B04F"
+					type: "random"
+				}
+				{
+					id: "0DAF5DC3E635769F"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "67E6BF97A5ED4FCA"
+				item: { count: 1, id: "mekanism:chemical_dissolution_chamber" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "79D7FABDC88F3979"
+			rewards: [
+				{
+					count: 32
+					id: "1E3287764BF64723"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "0E7293CEA34E2531"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "213A198959434F03"
+				item: { count: 1, id: "mekanismgenerators:heat_generator" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "25427444813CDFF5"
+			optional: true
+			rewards: [{
+				id: "12262DF19B2F1332"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3AD7D86725984D35"
+				item: { count: 1, id: "mekanismgenerators:advanced_solar_generator" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "18434A5F08C2FF4C"
+			optional: true
+			rewards: [
+				{
+					id: "4D4DA95B6BE9E5E3"
+					item: {
+						count: 1
+						id: "mekanism:basic_energy_cube"
+					}
+					type: "item"
+				}
+				{
+					id: "0B82190F447B727A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "7BD45E0C0D0993D4"
+				item: { count: 1, id: "mekanismgenerators:gas_burning_generator" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "27C7EB91C75A143D"
+			rewards: [
+				{
+					count: 2
+					id: "08DFD6FACFCC1BAF"
+					item: {
+						count: 1
+						id: "mekanism:basic_induction_provider"
+					}
+					type: "item"
+				}
+				{
+					id: "28F94AA2F0633F5D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "6EA7805CC9E3F778"
+				item: { count: 1, id: "mekanism:basic_induction_cell" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			id: "639BC1071C8C62E3"
+			rewards: [{
+				id: "30AD2A67D0CC61B6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "445D986D28EB0663"
+				item: { count: 1, id: "mekanism:atomic_disassembler" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			id: "6DA57B1C704E4009"
+			rewards: [
+				{
+					count: 16
+					id: "0F8C511107B7BDE0"
+					item: {
+						count: 1
+						id: "mekanism:ingot_steel"
+					}
+					type: "item"
+				}
+				{
+					id: "4A083EBD70C1DFEF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "36747280590A2BEB"
+				item: { count: 1, id: "mekanism:jetpack" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			id: "28D9032C412C9C90"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0B4EE407D116E211"
+					type: "random"
+				}
+				{
+					id: "6290434B0791A51C"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "67E10688ED3B7218"
+				item: { count: 1, id: "mekanism:mekasuit_bodyarmor" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -4.0d
+		}
+		{
+			id: "01C9E0D8D9994775"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "348942BA33CBC541"
+					type: "random"
+				}
+				{
+					id: "49A619FBA0FCF901"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "28DD2FE2156FA436"
+				item: { count: 1, id: "mekanism:digital_miner" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "43F00B2A7640A819"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6D39C063326A3BEA"
+					type: "random"
+				}
+				{
+					description: "Реактор может расплавиться. Правда может."
+					id: "0E84F7151E5E00E3"
+					type: "toast"
+				}
+				{
+					id: "09DDDC855D8F8227"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "4D5AE3B67360D47F"
+				item: { count: 1, id: "mekanismgenerators:fission_reactor_casing" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			id: "51E1DA6177D94C38"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "26D41919D0B5A955"
+					type: "random"
+				}
+				{
+					id: "5555993B1CB20E80"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1F9353C336077F11"
+				item: { count: 1, id: "mekanism:pellet_antimatter" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+	]
+}

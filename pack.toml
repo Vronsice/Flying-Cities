@@ -1,0 +1,13 @@
+name = "Летающие Города"
+author = "Vronsice"
+version = "1.5.71"
+pack-format = "packwiz:1.1.0"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.238"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b2e1a0834da305c5d5eb3b5a101cb235b17ee6936ac9378ce982a76c68647328"

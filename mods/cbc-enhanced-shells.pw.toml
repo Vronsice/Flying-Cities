@@ -1,0 +1,8 @@
+name = "CBC: Enhanced Shells"
+filename = "CBCmoreshells-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=1SxvPJLd71W7n1i3Ax5frV8aE37rRWs2_&export=download&confirm=t"
+hash-format = "sha512"
+hash = "561e1ac9d84d7decf4072ae22276bca6a4fc3c0cfab54913793058e534594b52f57ff95437bfd2d69a3b23d2e854171413b06bd529b2f5c70f412986ec382f8b"

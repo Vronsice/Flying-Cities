@@ -1,0 +1,8 @@
+name = "Project Red Exploration"
+filename = "ProjectRed-1.21.1-4.22.0-exploration.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TVQMH6pX/versions/JPs122sm/ProjectRed-1.21.1-4.22.0-exploration.jar"
+hash-format = "sha512"
+hash = "4a1f11d0dda4a724888dc790460c648f4b1404395b8ebc314f43ae0e2d369263847bc94c401e5ba4adddeff613d50ea909bd55effba58235daa2da0f5ee2699e"

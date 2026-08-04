@@ -1,0 +1,8 @@
+name = "Create Defensive"
+filename = "createdefensive-1.21.1-1.11.2.jar"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=1SHNUdsgbwPUto9ElV85i10QHayxhgyDZ&export=download&confirm=t"
+hash-format = "sha512"
+hash = "00700649daab36e588d59cd826b3794dc33a3971a6127c78b7aa255c495b4ec585dd86e09da8d3a45d99a928f890a5e59b2b53cde07d896035b2998c480b13c4"

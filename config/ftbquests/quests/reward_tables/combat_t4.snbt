@@ -1,0 +1,72 @@
+{
+	icon: {
+		id: "minecraft:nether_star"
+	}
+	id: "54898824D454E734"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			id: "7AADEB5470B9D756"
+			item: {
+				count: 1
+				id: "minecraft:diamond_block"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "67A1568125443FEA"
+			item: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 4
+			id: "771D2A47ED119B53"
+			item: {
+				count: 1
+				id: "cataclysm:ancient_metal_ingot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "1FF4959E8C160D76"
+			item: {
+				count: 1
+				id: "cataclysm:black_steel_ingot"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "1708819BDEBA71F1"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 32
+			id: "5B7A751A083E5FD3"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "0D93A2572F6383AE"
+			item: {
+				count: 1
+				id: "minecraft:nether_star"
+			}
+			weight: 2.0f
+		}
+	]
+	use_title: true
+}

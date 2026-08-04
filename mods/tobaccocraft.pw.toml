@@ -1,0 +1,8 @@
+name = "TobaccoCraft"
+filename = "tobacco-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://drive.usercontent.google.com/download?id=18vTZj7i5U74_91n9KIsMfYy2lwq9lINt&export=download&confirm=t"
+hash-format = "sha512"
+hash = "2ae8d8d2a2e9defb81d39a7393309ef55a31b087110d86e8ab4dc1e1ba7416779ff62c0507c4a6b19cacc3fea0d470bebd8a71588e146a35723016f18c41aca8"
