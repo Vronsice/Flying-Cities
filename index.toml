@@ -1286,9 +1286,8 @@ hash = "730c291e4e1108278ef933a9761b026bb52fa00571452077a62435d31cffb0bf"
 metafile = true
 
 [[files]]
-file = "resourcepacks/RU-Extra.pw.toml"
-hash = "dfd6c5883b82c755103e2c6ec4c0b01ca769324c387ab415915aa01e5a923326"
-metafile = true
+file = "resourcepacks/RU-Extra.zip"
+hash = "20b8907ce94421ff28a07ebbfa7b213662c0c440f0a6740e5b3cb081916ec276"
 
 [[files]]
 file = "servers.dat"

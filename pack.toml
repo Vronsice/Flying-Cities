@@ -1,6 +1,6 @@
 name = "Летающие Города"
 author = "Vronsice"
-version = "1.5.74"
+version = "1.5.75"
 pack-format = "packwiz:1.1.0"
 
 [versions]
@@ -10,4 +10,4 @@ neoforge = "21.1.238"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "80814f1ff9999d76d4d9b5cebdff4a2ea0e58aa40f7e2eecf1544d8ddbeb09c3"
+hash = "b354aff9685c9cc14a1d99e535991d4f24662fb74d105524170c344ae919d591"
