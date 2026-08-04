@@ -1,8 +1,0 @@
-name = "Byzantine Styles Pack for Minecolonies"
-filename = "Byzantine-1.21.1-37.jar"
-side = "both"
-
-[download]
-url = "https://drive.usercontent.google.com/download?id=1LzW6AixFbcT-3Dn1Tv5LKJFsAoQjMUEd&export=download&confirm=t"
-hash-format = "sha512"
-hash = "6690ab341f5da1de6f6cbbde8d60065e536cb640c948462609c5b01c6f92241351fffbc066b0b94294c60882a05367612789e7b2bf9b6ddd9e38c018bc308b37"

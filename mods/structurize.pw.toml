@@ -1,8 +1,0 @@
-name = "Structurize"
-filename = "structurize-1.0.830-1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://drive.usercontent.google.com/download?id=1gHg47-ApVwpbZJqOAfZbJONRvdP9wrqY&export=download&confirm=t"
-hash-format = "sha512"
-hash = "13d88abfbf62e9b82552cb71ea174aab5e52e8d564c96570211b36ddff046bb04142f8187c5547ed38c03183e96d7640669325e4b8f23ae45dfebae7d879ebf8"
