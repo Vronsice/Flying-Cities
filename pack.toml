@@ -1,6 +1,6 @@
 name = "Летающие Города"
 author = "Vronsice"
-version = "1.5.71"
+version = "1.5.72"
 pack-format = "packwiz:1.1.0"
 
 [versions]
